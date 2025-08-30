@@ -64,6 +64,7 @@ function Header() {
           <NavLink href="/about">About</NavLink>
           <NavLink href="/services">Services</NavLink>
           <NavLink href="/portfolio">Portfolio</NavLink>
+          <NavLink href="/testimonials">Testimonials</NavLink>
           <NavLink href="/contact">Contact</NavLink>
           <NavLink href="/terms">Terms</NavLink>
         </nav>
@@ -122,6 +123,11 @@ function Footer() {
             <li>
               <Link href="/portfolio" className="hover:text-white">
                 Case Studies
+              </Link>
+            </li>
+            <li>
+              <Link href="/testimonials" className="hover:text-white">
+                Testimonials
               </Link>
             </li>
             <li>
